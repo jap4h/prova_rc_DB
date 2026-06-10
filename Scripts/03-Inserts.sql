@@ -1,0 +1,309 @@
+INSERT INTO DEPARTAMENTOS VALUES(
+    (11),
+    ('Produção'),
+    ('FABRIL 2')
+);
+INSERT INTO DEPARTAMENTOS VALUES(
+    (21),
+    ('Engenharia'),
+    ('FABRIL 2')
+);
+INSERT INTO DEPARTAMENTOS VALUES(
+    (45),
+    ('Qualidade'),
+    ('FABRIL 3')
+);
+INSERT INTO DEPARTAMENTOS VALUES(
+    (56),
+    ('Logística'),
+    ('FABRIL 1')
+);
+INSERT INTO DEPARTAMENTOS VALUES(
+    (78),
+    ('Tecnologia da Informação'),
+    ('FABRIL 1')
+);
+
+
+INSERT INTO COLABORADORES VALUES(
+    (19284948499),
+    ('JOAO'),
+    ('SLA123@NAOSEI.COM'),
+    ('FERRAMENTEIRO'),
+    ('2026-09-24'),
+    (78)
+)
+
+INSERT INTO COLABORADORES VALUES(
+    (13794784794),
+    ('SLA'),
+    ('ROM@NAOSEI.COM'),
+    ('PSICOLOGO'),
+    ('2026-03-20'),
+    (56)
+)
+
+INSERT INTO COLABORADORES VALUES(
+    (12858948948),
+    ('JHOM'),
+    ('JHOM@NAOSEI.COM'),
+    ('ESTAGIARIO'),
+    ('2024-03-23'),
+    (56)
+)
+
+INSERT INTO COLABORADORES VALUES(
+    (22908494999),
+    ('SLA'),
+    ('RSOM@NAOSEI.COM'),
+    ('PSICOLOGO'),
+    ('2026-03-20'),
+    (45)
+)
+
+INSERT INTO COLABORADORES VALUES(
+    (39508409599),
+    ('PAULO'),
+    ('PAULO@NAOSEI.COM'),
+    ('GESTOR'),
+    ('2020-03-25'),
+    (21)
+)
+
+INSERT INTO COLABORADORES VALUES(
+    (32445465566),
+    ('JOTA'),
+    ('JOTA@NAOSEI.COM'),
+    ('ADMNISTRADOR GERAL'),
+    ('2019-05-29'),
+    (11)
+)
+
+
+INSERT INTO CATEGORIA VALUES(
+    ('Computação')
+)
+
+INSERT INTO CATEGORIA VALUES(
+    ('Rede')
+)
+
+INSERT INTO CATEGORIA VALUES(
+    ('Impressão')
+)
+
+INSERT INTO CATEGORIA VALUES(
+    ('Mobilidade')
+)
+
+INSERT INTO CATEGORIA VALUES(
+    ('Servidores')
+)
+
+INSERT INTO FORNECEDORES VALUES(
+    (18938-800),
+    ('NAO SEI'),
+    (4798489849),
+    ('SAO JOAO')
+)
+
+INSERT INTO FORNECEDORES VALUES(
+    (20149-900),
+    ('NAO SEI'),
+    (8947989839),
+    ('PENHA')
+)
+
+INSERT INTO FORNECEDORES VALUES(
+    (90485-867),
+    ('NAO SEI'),
+    (3874874845),
+    ('RIO DE JANEIRO')
+)
+
+INSERT INTO FORNECEDORES VALUES(
+    (36474-768),
+    ('NAO SEI'),
+    (47585904050),
+    ('JARAGUA DO SUL')
+)
+
+INSERT INTO FORNECEDORES VALUES(
+    (37658-890),
+    ('NAO SEI'),
+    (47855859084),
+    ('SAO PAULO')
+)
+
+INSERT INTO EQUIPAMENTOS VALUES(
+    (99),
+    (10.90),
+    ('EQUIPAMENTO BOM'),
+    ('PHILCO'),
+    ('V1'),
+    ('2024-03-04'),
+    ('FUNCIONANDO'),
+    (18938-800),
+    (19284948499),
+    ('Computação')
+)
+
+INSERT INTO EQUIPAMENTOS VALUES(
+    (23),
+    (3.90),
+    ('EQUIPAMENTO BOM'),
+    ('PHILCO'),
+    ('V1'),
+    ('2024-03-04'),
+    ('FUNCIONANDO'),
+    (20149-900),
+    (13794784794),
+    ('Computação')
+)
+
+INSERT INTO EQUIPAMENTOS VALUES(
+    (33),
+    (15.90),
+    ('EQUIPAMENTO RUIM'),
+    ('PHILCO'),
+    ('V1'),
+    ('2024-03-04'),
+    ('INAPTO'),
+    (18938-800),
+    (19284948499),
+    ('Rede')
+)
+
+INSERT INTO EQUIPAMENTOS VALUES(
+    (44),
+    (16.90),
+    ('EQUIPAMENTO RUIM'),
+    ('PHILCO'),
+    ('V1'),
+    ('2024-03-04'),
+    ('INAPTO'),
+    (18938-800),
+    (19284948499),
+    ('Impressao')
+)
+
+INSERT INTO EQUIPAMENTOS VALUES(
+    (11),
+    (19.90),
+    ('EQUIPAMENTO BOM'),
+    ('PHILCO'),
+    ('V1'),
+    ('2024-03-04'),
+    ('FUNCIONANDO'),
+    (18938-800),
+    (19284948499),
+    ('Mobilidade')
+)
+
+INSERT INTO CHAMADOS VALUES(
+    (111),
+    ('2026-03-09'),
+    ('EQUIPAMENTO PRECISA DE MANUTENCAO'),
+    ('PEQUENA'),
+    ('EM ESPERA'),
+    ( '2027-01-01'),
+    (13794784794),
+    (11)
+
+)
+
+INSERT INTO CHAMADOS VALUES(
+    (112),
+    ('2026-04-23'),
+    ('EQUIPAMENTO PRECISA DE MANUTENCAO'),
+    ('MEDIA'),
+    ('EM ESPERA'),
+    ( '2027-01-01'),
+    (12858948948),
+    (22)
+)
+
+INSERT INTO CHAMADOS VALUES(
+    (113),
+    ('2026-02-13'),
+    ('EQUIPAMENTO PRECISA DE MANUTENCAO'),
+    ('PEQUENA'),
+    ('TERMINADA'),
+    ('2026-05-05'),
+    (22908494999),
+    (44)
+
+)
+
+INSERT INTO CHAMADOS VALUES(
+    (114),
+    ('2026-05-26'),
+    ('EQUIPAMENTO PRECISA DE MANUTENCAO'),
+    ('ALTA'),
+    ('EM ESPERA'),
+    ('2027-01-01'),
+    (39508409599),
+    (23)
+
+)
+
+INSERT INTO CHAMADOS VALUES(
+    (115),
+    ('2025-03-23'),
+    ('EQUIPAMENTO PRECISA DE MANUTENCAO'),
+    ('PEQUENA'),
+    ('EM ESPERA'),
+    ('2027-01-01'),
+    (39508409599),
+    (11)
+
+)
+
+
+
+
+
+INSERT INTO MANUTENCAO VALUES(
+    (1),
+    ('2026-05-09'),
+    ('EQUIPAMENTO FOI COONSERTADO'),
+    ('00:40:00'),
+    (500.50),
+    (111)
+);
+
+INSERT INTO MANUTENCAO VALUES(
+    (2),
+    ('2025-06-04'),
+    ('EQUIPAMENTO FOI COONSERTADO'),
+    ('00:54:00'),
+    (345.50),
+    (112)
+);
+
+INSERT INTO MANUTENCAO VALUES(
+    (3),
+    ('2023-09-09'),
+    ('CONSERTO NAO FOI REALIZADO COM EXITO'),
+    ('00:59:00'),
+    (743.50),
+    (113)
+);
+
+INSERT INTO MANUTENCAO VALUES(
+    (4),
+    ('2020-05-05'),
+    ('EQUIPAMENTO FOI COONSERTADO'),
+    ('00:25:00'),
+    (500.50),
+    (114)
+);
+
+INSERT INTO MANUTENCAO VALUES(
+    (5),
+    ('2019-08-26'),
+    ('EQUIPAMENTO FOI COONSERTADO'),
+    ('00:40:00'),
+    (789.50),
+    (115)
+);
